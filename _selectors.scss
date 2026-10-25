@@ -44,6 +44,8 @@ $grove-selectors-base: (
   episode-list-title:  '.EplB-header-title, .EplA-header-title',
   episode-list-item:   '.EplB-items-item, .EplA-items-item',
 
+  search-result-item: '.EventSearchResultsModule-results-item, .EventSearchResultsModule-spotlights-item, .SearchResultsModule-results-item, .SearchResultsModule-spotlights-item',
+
   // Typography
   promo-title:   '[class^="Promo"][class$="-title"]',
   // Grove uses both -header and -heading for component headings.

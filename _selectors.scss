@@ -46,6 +46,9 @@ $grove-selectors-base: (
 
   search-result-item: '.EventSearchResultsModule-results-item, .EventSearchResultsModule-spotlights-item, .SearchResultsModule-results-item, .SearchResultsModule-spotlights-item',
 
+  event-icon: '.PromoEvent-icon, [class^="EventPage-information-"][class$="-icon"]',
+  event-meta-item: '.PromoEvent-content-item, [class^="EventPage-information-"]',
+
   // Typography
   promo-title:   '[class^="Promo"][class$="-title"]',
   // Grove uses both -header and -heading for component headings.

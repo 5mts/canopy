@@ -8,7 +8,7 @@
 
 @mixin column-list(
   $columns: 3,
-  $gap: 0.7rem,
+  $gap: 1.5rem,
   $tile-padding: 20px 10px,
   $row-margin: 0 -10px,
   $two-col-at: grove-bp('md'),
@@ -41,15 +41,8 @@
       display: none;
     }
 
-    @include grove-selector('promo-audio-label') {
-      order: 1;
-      margin-top:0;
-    }
     @include grove-selector(('promo-title', 'promo-content', 'description')) {
       order: 2;
-    }
-    @include grove-selector('promo-title') {
-      margin-top:1rem;
     }
   }
 

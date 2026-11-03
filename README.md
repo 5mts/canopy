@@ -96,6 +96,7 @@ Imports alone add no CSS. Each `@include` adds the styles you request.
 | Add a dropdown or accordion | [Show and hide content](examples/disclosure.md) |
 | Move an element | [Relocation](examples/relocate.md) |
 | Mark the current section link or add a section menu | [Section navigation](examples/subnav.md) |
+| Start a live stream from a menu link | [Live stream links](examples/stream-links.md) |
 
 ## Run JavaScript when Grove adds content
 
@@ -140,6 +141,18 @@ relocate({ source: grove('podcast-subscribe'), dest: '#subscribe-slot' });
 ```
 
 Add an element with `id="subscribe-slot"` where you want the links. This moves all matching elements into it and handles new content after navigation. See [relocation](examples/relocate.md) for other positions and how to hide elements until they move.
+
+### Start a live stream from a link
+
+```js
+import { streamLinks } from '@5mts/canopy/stream-links.js';
+
+streamLinks();
+```
+
+Editors then link to the home page with a stream hash, such as
+`https://www.example.org/#stream-name=WTRN`. Each link becomes a button that
+plays that stream in the persistent player. See [live stream links](examples/stream-links.md).
 
 ### Add menus and show/hide buttons
 

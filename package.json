@@ -28,6 +28,7 @@
     "./relocate.js": "./relocate.js",
     "./disclosure.js": "./disclosure.js",
     "./subnav.js": "./subnav.js",
+    "./stream-links.js": "./stream-links.js",
     "./_selectors.scss": "./_selectors.scss",
     "./_layout.scss": "./_layout.scss"
   },
@@ -43,6 +44,7 @@
     "relocate.js",
     "disclosure.js",
     "subnav.js",
+    "stream-links.js",
     "README.md",
     "LICENSE"
   ],

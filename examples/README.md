@@ -9,3 +9,4 @@ start with inline snippets.
 - [Section navigation](subnav.md) — mark the current page and add a mobile menu.
 - [Move content](relocate.md) — move elements when a page loads or changes.
 - [Left sidebar](sidebar-left.md) — place the sidebar on the left or above the page.
+- [Live stream links](stream-links.md) — turn home-page links into live-stream buttons.

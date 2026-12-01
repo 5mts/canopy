@@ -1,0 +1,38 @@
+// Position the sheet from player-sheet.js. The script measures which side of
+// the player has room and sets data-canopy-sheet-side; this places the sheet
+// there, full width, and resets the toggle button. Put the sheet's colors,
+// spacing, and height in the content block.
+//
+//   @include player-sheet {
+//     background: white;
+//     padding: 1rem;
+//   }
+
+@use '../selectors' as *;
+
+@mixin player-sheet($sheet-class: 'canopy-player-sheet', $toggle-class: 'canopy-player-sheet-toggle') {
+  @include grove-selector('audio-player') {
+    // Zero specificity, so your toggle styles win.
+    :where(.#{$toggle-class}) {
+      align-items: center;
+      padding: 0 12px;
+      border: 0;
+      background: none;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .#{$sheet-class} {
+      position: absolute;
+      left: 0;
+      right: 0;
+
+      &[hidden] { display: none; }
+      &[data-canopy-sheet-side='above'] { bottom: 100%; }
+      &[data-canopy-sheet-side='below'] { top: 100%; }
+
+      @content;
+    }
+  }
+}

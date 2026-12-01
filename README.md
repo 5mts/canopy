@@ -97,6 +97,7 @@ Imports alone add no CSS. Each `@include` adds the styles you request.
 | Move an element | [Relocation](examples/relocate.md) |
 | Mark the current section link or add a section menu | [Section navigation](examples/subnav.md) |
 | Start a live stream from a menu link | [Live stream links](examples/stream-links.md) |
+| Add a button and panel to the audio player | [Player sheet](examples/player-sheet.md) |
 
 ## Run JavaScript when Grove adds content
 
@@ -153,6 +154,18 @@ streamLinks();
 Editors then link to the home page with a stream hash, such as
 `https://www.example.org/#stream-name=WTRN`. Each link becomes a button that
 plays that stream in the persistent player. See [live stream links](examples/stream-links.md).
+
+### Add a panel to the audio player
+
+```js
+import { playerSheet } from '@5mts/canopy/player-sheet.js';
+
+playerSheet({ trigger: '<svg …></svg>', content: '<p>Now playing…</p>', label: 'Details' });
+```
+
+This puts a button in the persistent player that opens your content above
+or below it, whichever side has room. Position it with the `player-sheet`
+Sass mixin. See [player sheet](examples/player-sheet.md).
 
 ### Add menus and show/hide buttons
 

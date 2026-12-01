@@ -10,3 +10,4 @@ start with inline snippets.
 - [Move content](relocate.md) — move elements when a page loads or changes.
 - [Left sidebar](sidebar-left.md) — place the sidebar on the left or above the page.
 - [Live stream links](stream-links.md) — turn home-page links into live-stream buttons.
+- [Player sheet](player-sheet.md) — add a button to the audio player that opens a panel.
